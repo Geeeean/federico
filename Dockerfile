@@ -7,7 +7,7 @@ COPY . .
 RUN npm run build
 
 # 2) Backend: release binary
-FROM rust:1.99-slim-bookworm AS server
+FROM rust:1.101-slim-bookworm AS server
 WORKDIR /src
 COPY server/Cargo.toml server/Cargo.lock ./
 # Cache dependency builds separately from our code.
